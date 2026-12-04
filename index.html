@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BŌSAI JAPAN — Cẩm Nang Ứng Phó Động Đất & Sóng Thần</title>
+  <title>BŌSAI JAPAN — Cẩm Nang Kiến Thức & Kỹ Năng Ứng Phó Động Đất, Sóng Thần</title>
 
   <!-- Google Fonts: Be Vietnam Pro, Noto Sans JP, JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -30,7 +30,7 @@
     </div>
   </div>
 
-  <!-- Thanh điều hướng chính (Hỗ trợ cả Laptop & Điện thoại) -->
+  <!-- Thanh điều hướng chính (4 phần chuẩn + 1 nút chuyển ngữ VI <-> JA) -->
   <header class="navbar" id="navbar">
     <div class="container navbar-inner">
       <a href="#" class="brand">
@@ -43,11 +43,10 @@
 
       <nav aria-label="Điều hướng chính">
         <ul class="nav-links">
-          <li><a href="#protocol" data-i18n="navProtocol">Phản ứng tức thì</a></li>
-          <li><a href="#shindo" data-i18n="navShindo">Thang Shindo</a></li>
-          <li><a href="#tsunami" data-i18n="navTsunami">Sơ tán Sóng thần</a></li>
-          <li><a href="#checklist" data-i18n="navChecklist">Túi sinh tồn 72h</a></li>
-          <li><a href="#drill" data-i18n="navDrill">Kiểm tra phản xạ</a></li>
+          <li><a href="#knowledge" data-i18n="navKnowledge">1. Trang bị kiến thức</a></li>
+          <li><a href="#shindo" data-i18n="navShindo">2. Thang Shindo</a></li>
+          <li><a href="#skills" data-i18n="navSkills">3. Kỹ năng ứng phó</a></li>
+          <li><a href="#drill" data-i18n="navDrill">4. Kiểm tra phản xạ</a></li>
         </ul>
       </nav>
 
@@ -80,11 +79,10 @@
     <div class="mobile-nav-drawer" id="mobileNavDrawer">
       <div class="container">
         <ul class="mobile-nav-list">
-          <li><a href="#protocol" class="mobile-nav-link" data-i18n="mNavProtocol">01. Phản ứng tức thì theo bối cảnh</a></li>
+          <li><a href="#knowledge" class="mobile-nav-link" data-i18n="mNavKnowledge">01. Trang bị kiến thức Động đất & Sóng thần</a></li>
           <li><a href="#shindo" class="mobile-nav-link" data-i18n="mNavShindo">02. Thang cường độ địa chấn Shindo</a></li>
-          <li><a href="#tsunami" class="mobile-nav-link" data-i18n="mNavTsunami">03. Quy tắc sơ tán Sóng thần</a></li>
-          <li><a href="#checklist" class="mobile-nav-link" data-i18n="mNavChecklist">04. Danh mục túi sinh tồn 72 giờ</a></li>
-          <li><a href="#drill" class="mobile-nav-link" data-i18n="mNavDrill">05. Kiểm tra phản xạ sinh tồn</a></li>
+          <li><a href="#skills" class="mobile-nav-link" data-i18n="mNavSkills">03. Kỹ năng ứng phó & Túi sinh tồn (a – e)</a></li>
+          <li><a href="#drill" class="mobile-nav-link" data-i18n="mNavDrill">04. Kiểm tra phản xạ sinh tồn</a></li>
         </ul>
       </div>
     </div>
@@ -134,16 +132,16 @@
               Chủ động giữ mạng sống trong 10 giây đầu tiên khi mặt đất rung chuyển.
             </h1>
             <p class="hero-desc" data-i18n="heroDesc">
-              Trang bị quy trình phản ứng chuẩn xác tại nhà riêng, tàu điện, văn phòng và khu vực ven biển Nhật Bản — từ lúc còi báo động EEW vang lên đến khi tới điểm lánh nạn an toàn.
+              Hệ thống hóa từ nền tảng kiến thức địa chấn, thang đo Shindo đến kỹ năng phản ứng tức thì, túi sinh tồn 24h – 72h và kiểm tra phản xạ thực tế tại Nhật Bản.
             </p>
             <div class="hero-actions">
-              <a href="#protocol" class="btn-primary">
-                <span data-i18n="heroCtaPrimary">Xem quy trình ứng phó</span>
+              <a href="#knowledge" class="btn-primary">
+                <span data-i18n="heroCtaPrimary">Bắt đầu từ kiến thức nền tảng</span>
                 <i data-lucide="arrow-right" width="17" height="17"></i>
               </a>
-              <a href="#checklist" class="btn-secondary">
-                <i data-lucide="backpack" width="17" height="17"></i>
-                <span data-i18n="heroCtaSecondary">Kiểm tra túi sinh tồn 72h</span>
+              <a href="#skills" class="btn-secondary">
+                <i data-lucide="shield-check" width="17" height="17"></i>
+                <span data-i18n="heroCtaSecondary">Xem kỹ năng ứng phó (3a – 3e)</span>
               </a>
             </div>
           </div>
@@ -182,97 +180,145 @@
     </div>
   </section>
 
-  <!-- Section 1: Phản ứng theo bối cảnh thực tế -->
-  <section id="protocol">
+  <!-- =====================================================================
+       MỤC 1: PHẦN TRANG BỊ KIẾN THỨC (KHÁI NIỆM, NGUYÊN NHÂN, HẬU QUẢ + ANIMATION)
+       ===================================================================== -->
+  <section id="knowledge">
     <div class="container">
       <div class="section-header reveal-up">
         <div>
           <div class="section-tag">
-            <i data-lucide="compass" width="15" height="15"></i>
-            <span data-i18n="sec1Tag">01 / PHẢN ỨNG THEO BỐI CẢNH</span>
+            <i data-lucide="book-open" width="15" height="15"></i>
+            <span data-i18n="sec1Tag">01 / PHẦN TRANG BỊ KIẾN THỨC</span>
           </div>
-          <h2 class="section-title" data-i18n="sec1Title">Bạn đang ở đâu khi động đất xảy ra?</h2>
+          <h2 class="section-title" data-i18n="sec1Title">Hiểu rõ bản chất Động đất & Sóng thần</h2>
         </div>
         <p class="section-subtitle" data-i18n="sec1Sub">
-          Chọn vị trí hiện tại để xem quy tắc hành động tiêu chuẩn và hình ảnh mô phỏng khu vực an toàn tương ứng.
+          Nắm vững cơ chế địa chất, nguyên nhân hình thành và chuỗi hậu quả giúp bạn đưa ra quyết định sinh tồn chính xác thay vì hoảng loạn.
         </p>
       </div>
 
-      <div class="scenario-tabs reveal-up" role="tablist">
-        <button class="scenario-tab active" data-scenario="home" type="button">
-          <i data-lucide="home" width="16" height="16"></i>
-          <span data-i18n="tabHome">Trong nhà / Chung cư</span>
-        </button>
-        <button class="scenario-tab" data-scenario="street" type="button">
-          <i data-lucide="building-2" width="16" height="16"></i>
-          <span data-i18n="tabStreet">Ngoài đường phố</span>
-        </button>
-        <button class="scenario-tab" data-scenario="train" type="button">
-          <i data-lucide="train-front" width="16" height="16"></i>
-          <span data-i18n="tabTrain">Tàu điện / Nhà ga</span>
-        </button>
-        <button class="scenario-tab" data-scenario="coast" type="button">
-          <i data-lucide="waves" width="16" height="16"></i>
-          <span data-i18n="tabCoast">Vùng ven biển</span>
-        </button>
+      <!-- Khung mô phỏng chuyển động tương tác (Cơ chế Động đất vs Cơ chế Sóng thần) -->
+      <div class="mechanism-stage reveal-up">
+        <div class="mechanism-header">
+          <div class="mechanism-title-group">
+            <span class="mono mechanism-code" id="mechCode">SIMULATION // TECTONIC-FAULT</span>
+            <h3 class="mechanism-heading" id="mechHeading">Mô phỏng cơ chế đứt gãy mảng kiến tạo gây động đất</h3>
+          </div>
+          <div class="mechanism-controls" role="tablist">
+            <button class="mech-btn active" data-mode="earthquake" type="button">
+              <i data-lucide="layers" width="15" height="15"></i>
+              <span data-i18n="mechBtnQuake">Cơ chế Động đất</span>
+            </button>
+            <button class="mech-btn" data-mode="tsunami" type="button">
+              <i data-lucide="waves" width="15" height="15"></i>
+              <span data-i18n="mechBtnTsunami">Cơ chế Sóng thần</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="mechanism-canvas-wrap">
+          <canvas id="mechanismCanvas" height="270"></canvas>
+          <div class="mechanism-legend" id="mechanismLegend"></div>
+        </div>
+
+        <p class="mechanism-caption" id="mechanismCaption">
+          Mảng Thái Bình Dương hút chìm dưới mảng lục địa Nhật Bản; khi ứng suất vượt giới hạn, lớp vỏ Trái Đất bật nảy giải phóng sóng địa chấn P và S lan truyền lên mặt đất.
+        </p>
       </div>
 
-      <div class="scenario-stage reveal-up">
-        <div class="scenario-visual" id="scenarioVisual">
-          <img
-            id="scenarioImgA"
-            class="scenario-img is-visible"
-            src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1200&q=85"
-            alt="Minh họa bối cảnh ứng phó"
-          />
-          <img
-            id="scenarioImgB"
-            class="scenario-img"
-            src=""
-            alt=""
-          />
-          <div class="visual-top-tag mono" id="scenarioZoneTag">
-            SAFE ZONE // DƯỚI BÀN KIÊN CỐ
+      <!-- 3 Khối kiến thức trọng tâm: Khái niệm — Nguyên nhân — Hậu quả -->
+      <div class="knowledge-grid">
+        <!-- Thẻ 1: Khái niệm -->
+        <article class="knowledge-card reveal-up" style="--delay: 0s;">
+          <div class="knowledge-media">
+            <img
+              src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80"
+              alt="Cấu trúc vỏ Trái Đất và vành đai địa chấn Thái Bình Dương"
+              loading="lazy"
+            />
+            <span class="knowledge-badge mono">01 // DEFINITION</span>
           </div>
-          <div class="visual-badge" id="scenarioCaption">
-            Ưu tiên chui xuống gầm bàn chắc chắn, dùng gối hoặc cặp sách che vùng gáy và đầu.
+          <div class="knowledge-body">
+            <h3 data-i18n="kCard1Title">Thế nào là Động đất & Sóng thần?</h3>
+            <ul class="knowledge-list">
+              <li>
+                <strong data-i18n="kCard1Item1Label">Động đất (地震 - Jishin):</strong>
+                <span data-i18n="kCard1Item1Desc">Là sự rung chuyển đột ngột của vỏ Trái Đất do giải phóng năng lượng tích tụ dọc theo các đứt gãy địa chất sâu dưới lòng đất.</span>
+              </li>
+              <li>
+                <strong data-i18n="kCard1Item2Label">Sóng thần (津波 - Tsunami):</strong>
+                <span data-i18n="kCard1Item2Desc">Là chuỗi sóng biển có bước sóng cực dài (hàng trăm km) sinh ra khi một khối lượng nước khổng lồ bị đẩy dịch chuyển đột ngột từ đáy đại dương.</span>
+              </li>
+            </ul>
           </div>
-        </div>
+        </article>
 
-        <div class="scenario-body" id="scenarioBody">
-          <div>
-            <span class="mono scenario-code" id="scenarioCode">
-              PROTOCOL // INDOOR-01
-            </span>
-            <h3 class="scenario-title" id="scenarioTitle">
-              Trong nhà riêng hoặc căn hộ cao tầng
-            </h3>
-
-            <ul class="protocol-list" id="scenarioSteps"></ul>
+        <!-- Thẻ 2: Nguyên nhân -->
+        <article class="knowledge-card reveal-up" style="--delay: 0.1s;">
+          <div class="knowledge-media">
+            <img
+              src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=900&q=80"
+              alt="Đại dương sâu và đới hút chìm rãnh Nhật Bản"
+              loading="lazy"
+            />
+            <span class="knowledge-badge mono">02 // CAUSES</span>
           </div>
-
-          <div class="forbidden-box">
-            <i data-lucide="alert-octagon" width="18" height="18"></i>
-            <div>
-              <strong data-i18n="forbiddenLabel">Tuyệt đối tránh:</strong>
-              <span id="scenarioWarning">Không chạy lao ra cầu thang hoặc dùng thang máy khi tòa nhà đang rung lắc.</span>
-            </div>
+          <div class="knowledge-body">
+            <h3 data-i18n="kCard2Title">Nguyên nhân hình thành tại Nhật Bản</h3>
+            <ul class="knowledge-list">
+              <li>
+                <strong data-i18n="kCard2Item1Label">Giao điểm 4 mảng kiến tạo:</strong>
+                <span data-i18n="kCard2Item1Desc">Nhật Bản nằm trên Vành đai lửa Thái Bình Dương — nơi mảng Thái Bình Dương và mảng Philippines liên tục hút chìm dưới mảng Bắc Mỹ và Á-Âu.</span>
+              </li>
+              <li>
+                <strong data-i18n="kCard2Item2Label">Đứt gãy đáy biển kích hoạt sóng thần:</strong>
+                <span data-i18n="kCard2Item2Desc">Khi động đất nông dưới đáy biển (độ lớn từ M6.5 trở lên) làm đáy biển nâng lên hoặc sụt lún theo chiều thẳng đứng, cột nước phía trên bị đội lên tạo thành sóng thần.</span>
+              </li>
+            </ul>
           </div>
-        </div>
+        </article>
+
+        <!-- Thẻ 3: Hậu quả -->
+        <article class="knowledge-card reveal-up" style="--delay: 0.2s;">
+          <div class="knowledge-media">
+            <img
+              src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=900&q=80"
+              alt="Hạ tầng đô thị và rủi ro thứ cấp sau động đất lớn"
+              loading="lazy"
+            />
+            <span class="knowledge-badge mono">03 // CONSEQUENCES</span>
+          </div>
+          <div class="knowledge-body">
+            <h3 data-i18n="kCard3Title">Hậu quả trực tiếp & Thiệt hại thứ cấp</h3>
+            <ul class="knowledge-list">
+              <li>
+                <strong data-i18n="kCard3Item1Label">Tác động từ rung chấn:</strong>
+                <span data-i18n="kCard3Item1Desc">Đổ sập đồ nội thất, vỡ kính cao tầng, nứt gãy đường giao thông, sạt lở đất và chập điện gây hỏa hoạn diện rộng sau động đất.</span>
+              </li>
+              <li>
+                <strong data-i18n="kCard3Item2Label">Sức tàn phá của sóng thần:</strong>
+                <span data-i18n="kCard3Item2Desc">Khi tiến vào vùng nước nông ven bờ, sóng chậm lại nhưng dâng cao tới 10–30m, cuốn trôi nhà cửa, phương tiện và cắt đứt điện – nước – viễn thông nhiều ngày.</span>
+              </li>
+            </ul>
+          </div>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- Section 2: Thang địa chấn JMA Shindo + Máy đo sóng địa chấn trực quan -->
+  <!-- =====================================================================
+       MỤC 2: THANG SHINDO (MÔ PHỎNG BIÊN ĐỘ RUNG + TÁC ĐỘNG CẤP ĐỘ)
+       ===================================================================== -->
   <section id="shindo">
     <div class="container">
       <div class="section-header reveal-up">
         <div>
           <div class="section-tag">
             <i data-lucide="activity" width="15" height="15"></i>
-            <span data-i18n="sec2Tag">02 / THANG ĐO ĐỊA CHẤN NHẬT BẢN</span>
+            <span data-i18n="sec2Tag">02 / THANG SHINDO (気象庁震度階級)</span>
           </div>
-          <h2 class="section-title" data-i18n="sec2Title">Hiểu đúng thang cường độ Shindo (震度)</h2>
+          <h2 class="section-title" data-i18n="sec2Title">Hiểu đúng thang cường độ địa chấn Shindo (震度)</h2>
         </div>
         <p class="section-subtitle" data-i18n="sec2Sub">
           Nhật Bản đo mức độ rung lắc thực tế tại mặt đất theo thang Shindo (từ 0 đến 7), khác với độ lớn Magnitude tại tâm chấn.
@@ -320,193 +366,389 @@
     </div>
   </section>
 
-  <!-- Section 3: Quy tắc sinh tồn Sóng thần -->
-  <section id="tsunami" class="tsunami-section">
-    <div class="tsunami-grid-pattern" aria-hidden="true"></div>
-    <div class="container">
-      <div class="section-header reveal-up">
-        <div>
-          <div class="section-tag tsunami">
-            <i data-lucide="compass" width="15" height="15"></i>
-            <span data-i18n="sec3Tag">03 / QUY TẮC SƠ TÁN SÓNG THẦN (津波避難)</span>
-          </div>
-          <h2 class="section-title" data-i18n="sec3Title">Ba nguyên tắc vàng tại khu vực ven biển</h2>
-        </div>
-        <p class="section-subtitle" data-i18n="sec3Sub">
-          Sóng thần tại Nhật Bản di chuyển với vận tốc tương đương máy bay phản lực ngoài khơi và có thể ập vào bờ chỉ sau vài phút.
-        </p>
-      </div>
-
-      <div class="tsunami-grid">
-        <article class="tsunami-card reveal-up" style="--delay: 0s;">
-          <div class="tsunami-card-media">
-            <img
-              src="https://images.unsplash.com/photo-1505118380757-91f5f5632de0?auto=format&fit=crop&w=900&q=80"
-              alt="Bờ biển Nhật Bản với cảnh báo sóng thần tức thì"
-              loading="lazy"
-            />
-            <span class="media-telemetry mono">TIME // +03:00 MIN</span>
-          </div>
-          <div class="tsunami-card-body">
-            <div class="tsunami-card-head">
-              <i data-lucide="timer" width="22" height="22" class="tsunami-icon"></i>
-              <span class="tsunami-metric" data-i18n="tsu1Metric">03 PHÚT</span>
-            </div>
-            <h3 data-i18n="tsu1Title">Rời bờ biển ngay lập tức</h3>
-            <p data-i18n="tsu1Desc">
-              Không chờ thông báo chính thức nếu cảm thấy rung chấn mạnh hoặc rung lắc kéo dài trên 30 giây gần bờ biển. Di chuyển ngay lập tức.
-            </p>
-          </div>
-        </article>
-
-        <article class="tsunami-card reveal-up" style="--delay: 0.1s;">
-          <div class="tsunami-card-media">
-            <img
-              src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=900&q=80"
-              alt="Sơ tán lên đồi cao hoặc tòa nhà lánh nạn sóng thần"
-              loading="lazy"
-            />
-            <span class="media-telemetry mono">ALTITUDE // ≥ 10–30M</span>
-          </div>
-          <div class="tsunami-card-body">
-            <div class="tsunami-card-head">
-              <i data-lucide="arrow-up-right" width="22" height="22" class="tsunami-icon"></i>
-              <span class="tsunami-metric" data-i18n="tsu2Metric">≥ 10 – 30M</span>
-            </div>
-            <h3 data-i18n="tsu2Title">Tìm điểm cao thay vì đi xa</h3>
-            <p data-i18n="tsu2Desc">
-              Ưu tiên chạy lên đồi cao hoặc các tòa nhà kiên cố có biển chỉ dẫn <strong>Tsunami Hinan Biru (津波避難ビル)</strong> từ tầng 3 trở lên.
-            </p>
-          </div>
-        </article>
-
-        <article class="tsunami-card reveal-up" style="--delay: 0.2s;">
-          <div class="tsunami-card-media">
-            <img
-              src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=900&q=80"
-              alt="Sóng biển dâng nhiều đợt liên tiếp sau động đất ngoài khơi"
-              loading="lazy"
-            />
-            <span class="media-telemetry mono">SURGE // MULTI-WAVE</span>
-          </div>
-          <div class="tsunami-card-body">
-            <div class="tsunami-card-head">
-              <i data-lucide="repeat" width="22" height="22" class="tsunami-icon"></i>
-              <span class="tsunami-metric" data-i18n="tsu3Metric">ĐỢT 2 & 3</span>
-            </div>
-            <h3 data-i18n="tsu3Title">Không quay lại cho đến khi gỡ lệnh</h3>
-            <p data-i18n="tsu3Desc">
-              Sóng thần gồm nhiều đợt liên tiếp; đợt thứ hai hoặc thứ ba thường cao và tàn phá mạnh hơn đợt đầu tiên. Tuyệt đối không về nhà lấy đồ.
-            </p>
-          </div>
-        </article>
-      </div>
-
-      <div class="elevation-banner reveal-up">
-        <div class="elevation-info">
-          <i data-lucide="footprints" width="28" height="28" class="tsunami-icon"></i>
-          <div>
-            <strong class="elevation-title" data-i18n="elevTitle">Sơ tán bằng cách đi bộ — Không sử dụng ô tô cá nhân</strong>
-            <span class="elevation-desc" data-i18n="elevDesc">
-              Tắc nghẽn giao thông và đường nứt gãy sau động đất sẽ kẹt cứng xe cộ ngay trong vùng ngập sóng thần.
-            </span>
-          </div>
-        </div>
-        <span class="mono jp-label elevation-jp">原則：徒歩避難</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- Section 4: Túi sinh tồn 72 giờ tương tác -->
-  <section id="checklist">
+  <!-- =====================================================================
+       MỤC 3: KỸ NĂNG ỨNG PHÓ (a, b, c, d, e)
+       ===================================================================== -->
+  <section id="skills" class="skills-master-section">
     <div class="container">
       <div class="section-header reveal-up">
         <div>
           <div class="section-tag">
-            <i data-lucide="briefcase-medical" width="15" height="15"></i>
-            <span data-i18n="sec4Tag">04 / CHUẨN BỊ TRƯỚC THẢM HỌA</span>
+            <i data-lucide="shield-check" width="15" height="15"></i>
+            <span data-i18n="sec3MasterTag">03 / KỸ NĂNG ỨNG PHÓ TOÀN DIỆN</span>
           </div>
-          <h2 class="section-title" data-i18n="sec4Title">Túi sinh tồn 72 giờ (非常持出袋)</h2>
+          <h2 class="section-title" data-i18n="sec3MasterTitle">Quy trình hành động & Chuẩn bị sinh tồn (a – e)</h2>
         </div>
-        <p class="section-subtitle" data-i18n="sec4Sub">
-          Lực lượng cứu hộ thường mất 3 ngày đầu để tiếp cận toàn diện. Hãy đánh dấu các vật dụng bạn đã chuẩn bị sẵn tại nhà.
+        <p class="section-subtitle" data-i18n="sec3MasterSub">
+          Năm nhóm kỹ năng thiết yếu từ phản xạ tại chỗ, sơ tán sóng thần, chuẩn bị túi sinh tồn 24h – 72h đến liên lạc khẩn cấp.
         </p>
       </div>
 
-      <div class="kit-layout reveal-up">
-        <aside class="kit-summary">
-          <div class="kit-visual-box">
+      <!-- Thanh điều hướng nhanh 5 mục con (3a -> 3e) -->
+      <div class="skill-subnav reveal-up">
+        <a href="#skill-3a" class="skill-pill" data-i18n="pill3a">3a. Phản ứng tức thì</a>
+        <a href="#skill-3b" class="skill-pill" data-i18n="pill3b">3b. Sơ tán sóng thần</a>
+        <a href="#skill-3c" class="skill-pill" data-i18n="pill3c">3c. Túi sinh tồn 24h</a>
+        <a href="#skill-3d" class="skill-pill" data-i18n="pill3d">3d. Túi sinh tồn 72h</a>
+        <a href="#skill-3e" class="skill-pill" data-i18n="pill3e">3e. Số gọi khẩn cấp</a>
+      </div>
+
+      <!-- ---------------- 3a. PHẢN ỨNG TỨC THÌ KHI ĐỘNG ĐẤT ---------------- -->
+      <div class="skill-block reveal-up" id="skill-3a">
+        <div class="sub-block-header">
+          <span class="sub-badge mono">3A</span>
+          <div>
+            <h3 class="sub-block-title" data-i18n="s3aTitle">Phản ứng tức thì khi động đất xảy ra</h3>
+            <p class="sub-block-desc" data-i18n="s3aDesc">Chọn vị trí hiện tại để xem quy tắc hành động tiêu chuẩn trong 10 giây đầu tiên.</p>
+          </div>
+        </div>
+
+        <div class="scenario-tabs" role="tablist">
+          <button class="scenario-tab active" data-scenario="home" type="button">
+            <i data-lucide="home" width="16" height="16"></i>
+            <span data-i18n="tabHome">Trong nhà / Chung cư</span>
+          </button>
+          <button class="scenario-tab" data-scenario="street" type="button">
+            <i data-lucide="building-2" width="16" height="16"></i>
+            <span data-i18n="tabStreet">Ngoài đường phố</span>
+          </button>
+          <button class="scenario-tab" data-scenario="train" type="button">
+            <i data-lucide="train-front" width="16" height="16"></i>
+            <span data-i18n="tabTrain">Tàu điện / Nhà ga</span>
+          </button>
+          <button class="scenario-tab" data-scenario="coast" type="button">
+            <i data-lucide="waves" width="16" height="16"></i>
+            <span data-i18n="tabCoast">Vùng ven biển</span>
+          </button>
+        </div>
+
+        <div class="scenario-stage">
+          <div class="scenario-visual" id="scenarioVisual">
             <img
-              id="kitImgA"
-              class="kit-preview-img is-visible"
-              src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=85"
-              alt="Ba lô sinh tồn khẩn cấp đặt tại lối ra vào"
+              id="scenarioImgA"
+              class="scenario-img is-visible"
+              src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1200&q=85"
+              alt="Minh họa bối cảnh ứng phó"
             />
             <img
-              id="kitImgB"
-              class="kit-preview-img"
+              id="scenarioImgB"
+              class="scenario-img"
               src=""
               alt=""
             />
-            <span class="kit-img-badge mono" id="kitCategoryLabel">72H EMERGENCY PACK</span>
-          </div>
-
-          <div class="progress-header">
-            <span class="progress-label" data-i18n="kitProgressLabel">Mức độ sẵn sàng của bạn</span>
-            <strong class="mono" id="kitPercentText">0%</strong>
-          </div>
-          <div class="progress-bar">
-            <div class="progress-fill" id="kitProgressFill"></div>
-          </div>
-
-          <div class="kit-stats">
-            <div class="stat-box">
-              <span data-i18n="kitStatCount">Vật dụng đã có</span>
-              <strong id="kitCountText">0 / 10</strong>
+            <div class="visual-top-tag mono" id="scenarioZoneTag">
+              SAFE ZONE // DƯỚI BÀN KIÊN CỐ
             </div>
-            <div class="stat-box">
-              <span data-i18n="kitStatWeight">Tổng trọng lượng</span>
-              <strong id="kitWeightText">0.0 kg</strong>
+            <div class="visual-badge" id="scenarioCaption">
+              Ưu tiên chui xuống gầm bàn chắc chắn, dùng gối hoặc cặp sách che vùng gáy và đầu.
             </div>
           </div>
 
-          <p class="kit-advice" data-i18n="kitAdvice">
-            Khuyến nghị trọng lượng lý tưởng để chạy bộ sơ tán: dưới <strong>10 kg</strong> đối với nam và <strong>7 kg</strong> đối với nữ.
-          </p>
-        </aside>
+          <div class="scenario-body" id="scenarioBody">
+            <div>
+              <span class="mono scenario-code" id="scenarioCode">
+                PROTOCOL // INDOOR-01
+              </span>
+              <h4 class="scenario-title" id="scenarioTitle">
+                Trong nhà riêng hoặc căn hộ cao tầng
+              </h4>
 
-        <div class="kit-checklist">
-          <div class="kit-filters" id="kitFilters">
-            <button class="filter-chip active" data-cat="all" data-i18n="filterAll" type="button">Tất cả (10)</button>
-            <button class="filter-chip" data-cat="water" data-i18n="filterWater" type="button">Nước & Thực phẩm</button>
-            <button class="filter-chip" data-cat="medical" data-i18n="filterMedical" type="button">Y tế & Vệ sinh</button>
-            <button class="filter-chip" data-cat="gear" data-i18n="filterGear" type="button">Chiếu sáng & Liên lạc</button>
-            <button class="filter-chip" data-cat="docs" data-i18n="filterDocs" type="button">Giấy tờ & Tiền mặt</button>
+              <ul class="protocol-list" id="scenarioSteps"></ul>
+            </div>
+
+            <div class="forbidden-box">
+              <i data-lucide="alert-octagon" width="18" height="18"></i>
+              <div>
+                <strong data-i18n="forbiddenLabel">Tuyệt đối tránh:</strong>
+                <span id="scenarioWarning">Không chạy lao ra cầu thang hoặc dùng thang máy khi tòa nhà đang rung lắc.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ---------------- 3b. SƠ TÁN SÓNG THẦN ---------------- -->
+      <div class="skill-block tsunami-panel-wrap reveal-up" id="skill-3b">
+        <div class="tsunami-grid-pattern" aria-hidden="true"></div>
+        <div class="tsunami-inner">
+          <div class="sub-block-header light">
+            <span class="sub-badge tsunami mono">3B</span>
+            <div>
+              <h3 class="sub-block-title" data-i18n="s3bTitle">Sơ tán Sóng thần (津波避難の三原則)</h3>
+              <p class="sub-block-desc" data-i18n="s3bDesc">Ba nguyên tắc sống còn khi có rung chấn mạnh tại khu vực duyên hải hoặc cửa sông.</p>
+            </div>
           </div>
 
-          <div class="checklist-items" id="checklistContainer"></div>
+          <div class="tsunami-grid">
+            <article class="tsunami-card">
+              <div class="tsunami-card-media">
+                <img
+                  src="https://images.unsplash.com/photo-1505118380757-91f5f5632de0?auto=format&fit=crop&w=900&q=80"
+                  alt="Bờ biển Nhật Bản với cảnh báo sóng thần tức thì"
+                  loading="lazy"
+                />
+                <span class="media-telemetry mono">TIME // +03:00 MIN</span>
+              </div>
+              <div class="tsunami-card-body">
+                <div class="tsunami-card-head">
+                  <i data-lucide="timer" width="22" height="22" class="tsunami-icon"></i>
+                  <span class="tsunami-metric" data-i18n="tsu1Metric">03 PHÚT</span>
+                </div>
+                <h4 data-i18n="tsu1Title">Rời bờ biển ngay lập tức</h4>
+                <p data-i18n="tsu1Desc">
+                  Không chờ thông báo chính thức nếu cảm thấy rung chấn mạnh hoặc rung lắc kéo dài trên 30 giây gần bờ biển. Di chuyển ngay lập tức.
+                </p>
+              </div>
+            </article>
+
+            <article class="tsunami-card">
+              <div class="tsunami-card-media">
+                <img
+                  src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=900&q=80"
+                  alt="Sơ tán lên đồi cao hoặc tòa nhà lánh nạn sóng thần"
+                  loading="lazy"
+                />
+                <span class="media-telemetry mono">ALTITUDE // ≥ 10–30M</span>
+              </div>
+              <div class="tsunami-card-body">
+                <div class="tsunami-card-head">
+                  <i data-lucide="arrow-up-right" width="22" height="22" class="tsunami-icon"></i>
+                  <span class="tsunami-metric" data-i18n="tsu2Metric">≥ 10 – 30M</span>
+                </div>
+                <h4 data-i18n="tsu2Title">Tìm điểm cao thay vì đi xa</h4>
+                <p data-i18n="tsu2Desc">
+                  Ưu tiên chạy lên đồi cao hoặc các tòa nhà kiên cố có biển chỉ dẫn <strong>Tsunami Hinan Biru (津波避難ビル)</strong> từ tầng 3 trở lên.
+                </p>
+              </div>
+            </article>
+
+            <article class="tsunami-card">
+              <div class="tsunami-card-media">
+                <img
+                  src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=900&q=80"
+                  alt="Sóng biển dâng nhiều đợt liên tiếp sau động đất ngoài khơi"
+                  loading="lazy"
+                />
+                <span class="media-telemetry mono">SURGE // MULTI-WAVE</span>
+              </div>
+              <div class="tsunami-card-body">
+                <div class="tsunami-card-head">
+                  <i data-lucide="repeat" width="22" height="22" class="tsunami-icon"></i>
+                  <span class="tsunami-metric" data-i18n="tsu3Metric">ĐỢT 2 & 3</span>
+                </div>
+                <h4 data-i18n="tsu3Title">Không quay lại cho đến khi gỡ lệnh</h4>
+                <p data-i18n="tsu3Desc">
+                  Sóng thần gồm nhiều đợt liên tiếp; đợt thứ hai hoặc thứ ba thường cao và tàn phá mạnh hơn đợt đầu tiên. Tuyệt đối không về nhà lấy đồ.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="elevation-banner">
+            <div class="elevation-info">
+              <i data-lucide="footprints" width="28" height="28" class="tsunami-icon"></i>
+              <div>
+                <strong class="elevation-title" data-i18n="elevTitle">Sơ tán bằng cách đi bộ — Không sử dụng ô tô cá nhân</strong>
+                <span class="elevation-desc" data-i18n="elevDesc">
+                  Tắc nghẽn giao thông và đường nứt gãy sau động đất sẽ kẹt cứng xe cộ ngay trong vùng ngập sóng thần.
+                </span>
+              </div>
+            </div>
+            <span class="mono jp-label elevation-jp">原則：徒歩避難</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ---------------- 3c. TÚI SINH TỒN 24H (MANG THEO HẰNG NGÀY / THOÁT HIỂM NHANH) ---------------- -->
+      <div class="skill-block reveal-up" id="skill-3c">
+        <div class="sub-block-header">
+          <span class="sub-badge mono">3C</span>
+          <div>
+            <h3 class="sub-block-title" data-i18n="s3cTitle">Túi sinh tồn 24 giờ (一次持ち出し品 / 防災ポーチ)</h3>
+            <p class="sub-block-desc" data-i18n="s3cDesc">
+              Bộ vật dụng siêu gọn nhẹ (dưới 1.8 kg) luôn mang trong ba lô đi học/đi làm hoặc treo ngay cạnh cửa để thoát hiểm tức thì trong 24 giờ đầu.
+            </p>
+          </div>
+        </div>
+
+        <div class="kit24-card">
+          <div class="kit24-top-bar">
+            <div class="kit24-metrics">
+              <div class="kit24-pill">
+                <span data-i18n="kit24ReadyLabel">Sẵn sàng 24h:</span>
+                <strong class="mono" id="kit24CountText">0 / 6</strong>
+              </div>
+              <div class="kit24-pill">
+                <span data-i18n="kit24WeightLabel">Trọng lượng:</span>
+                <strong class="mono" id="kit24WeightText">0.0 kg</strong>
+              </div>
+            </div>
+            <div class="kit24-progress-wrap">
+              <div class="progress-bar compact">
+                <div class="progress-fill" id="kit24ProgressFill"></div>
+              </div>
+              <span class="mono kit24-pct" id="kit24PercentText">0%</span>
+            </div>
+          </div>
+
+          <div class="checklist-grid-2col" id="checklist24Container"></div>
+        </div>
+      </div>
+
+      <!-- ---------------- 3d. TÚI SINH TỒN 72H (DỰ TRỮ 3 NGÀY TẠI NHÀ) ---------------- -->
+      <div class="skill-block reveal-up" id="skill-3d">
+        <div class="sub-block-header">
+          <span class="sub-badge mono">3D</span>
+          <div>
+            <h3 class="sub-block-title" data-i18n="s3dTitle">Túi sinh tồn 72 giờ (非常持出袋 — Dự trữ 3 ngày)</h3>
+            <p class="sub-block-desc" data-i18n="s3dDesc">
+              Lực lượng cứu hộ thường mất 3 ngày đầu để tiếp cận toàn diện. Hãy đánh dấu các vật dụng bạn đã chuẩn bị sẵn tại nhà.
+            </p>
+          </div>
+        </div>
+
+        <div class="kit-layout">
+          <aside class="kit-summary">
+            <div class="kit-visual-box">
+              <img
+                id="kitImgA"
+                class="kit-preview-img is-visible"
+                src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=85"
+                alt="Ba lô sinh tồn khẩn cấp đặt tại lối ra vào"
+              />
+              <img
+                id="kitImgB"
+                class="kit-preview-img"
+                src=""
+                alt=""
+              />
+              <span class="kit-img-badge mono" id="kitCategoryLabel">72H EMERGENCY PACK</span>
+            </div>
+
+            <div class="progress-header">
+              <span class="progress-label" data-i18n="kitProgressLabel">Mức độ sẵn sàng 72h</span>
+              <strong class="mono" id="kitPercentText">0%</strong>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill" id="kitProgressFill"></div>
+            </div>
+
+            <div class="kit-stats">
+              <div class="stat-box">
+                <span data-i18n="kitStatCount">Vật dụng đã có</span>
+                <strong id="kitCountText">0 / 10</strong>
+              </div>
+              <div class="stat-box">
+                <span data-i18n="kitStatWeight">Tổng trọng lượng</span>
+                <strong id="kitWeightText">0.0 kg</strong>
+              </div>
+            </div>
+
+            <p class="kit-advice" data-i18n="kitAdvice">
+              Khuyến nghị trọng lượng lý tưởng để chạy bộ sơ tán: dưới <strong>10 kg</strong> đối với nam và <strong>7 kg</strong> đối với nữ.
+            </p>
+          </aside>
+
+          <div class="kit-checklist">
+            <div class="kit-filters" id="kitFilters">
+              <button class="filter-chip active" data-cat="all" data-i18n="filterAll" type="button">Tất cả (10)</button>
+              <button class="filter-chip" data-cat="water" data-i18n="filterWater" type="button">Nước & Thực phẩm</button>
+              <button class="filter-chip" data-cat="medical" data-i18n="filterMedical" type="button">Y tế & Vệ sinh</button>
+              <button class="filter-chip" data-cat="gear" data-i18n="filterGear" type="button">Chiếu sáng & Liên lạc</button>
+              <button class="filter-chip" data-cat="docs" data-i18n="filterDocs" type="button">Giấy tờ & Tiền mặt</button>
+            </div>
+
+            <div class="checklist-items" id="checklistContainer"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ---------------- 3e. SỐ GỌI KHẨN CẤP & LIÊN LẠC THẢM HỌA ---------------- -->
+      <div class="skill-block reveal-up" id="skill-3e">
+        <div class="sub-block-header">
+          <span class="sub-badge mono">3E</span>
+          <div>
+            <h3 class="sub-block-title" data-i18n="s3eTitle">Số gọi khẩn cấp & Hệ thống báo bình an tại Nhật</h3>
+            <p class="sub-block-desc" data-i18n="s3eDesc">
+              Ghi nhớ các đầu số miễn phí hoạt động ngay cả từ điện thoại công cộng hoặc điện thoại khóa màn hình.
+            </p>
+          </div>
+        </div>
+
+        <div class="hotline-cards-grid">
+          <div class="emergency-card urgent">
+            <div class="ec-top">
+              <span class="ec-number mono">119</span>
+              <span class="ec-jp jp-label">火事・救急</span>
+            </div>
+            <h4 data-i18n="ec119Title">Cứu hỏa & Xe cấp cứu</h4>
+            <p data-i18n="ec119Desc">Gọi khi có người bị thương nặng, mắc kẹt dưới đống đổ nát hoặc phát hiện cháy nổ sau động đất.</p>
+          </div>
+
+          <div class="emergency-card">
+            <div class="ec-top">
+              <span class="ec-number mono">110</span>
+              <span class="ec-jp jp-label">警察・事件事故</span>
+            </div>
+            <h4 data-i18n="ec110Title">Cảnh sát Nhật Bản</h4>
+            <p data-i18n="ec110Desc">Báo cáo tai nạn giao thông, sạt lở chặn đường, người mất tích hoặc cần hỗ trợ an ninh khẩn cấp.</p>
+          </div>
+
+          <div class="emergency-card">
+            <div class="ec-top">
+              <span class="ec-number mono">118</span>
+              <span class="ec-jp jp-label">海上保安庁</span>
+            </div>
+            <h4 data-i18n="ec118Title">Cứu nạn trên biển</h4>
+            <p data-i18n="ec118Desc">Đường dây khẩn cấp của Lực lượng Bảo vệ Bờ biển Nhật Bản khi gặp sự cố tàu thuyền hoặc nạn nhân bị cuốn trôi trên biển.</p>
+          </div>
+
+          <div class="emergency-card ntt">
+            <div class="ec-top">
+              <span class="ec-number mono">171</span>
+              <span class="ec-jp jp-label">災害用伝言ダイヤル</span>
+            </div>
+            <h4 data-i18n="ec171Title">Hộp thư thoại thảm họa NTT</h4>
+            <p data-i18n="ec171Desc">Bấm 171 → Bấm 1 để ghi âm lời nhắn bình an (30 giây), hoặc bấm 2 để nghe lại lời nhắn của người thân khi mạng di động nghẽn.</p>
+          </div>
+        </div>
+
+        <div class="sos-callout-bar">
+          <div class="sos-callout-text">
+            <i data-lucide="message-square-warning" width="22" height="22"></i>
+            <div>
+              <strong data-i18n="sosBarTitle">Không giao tiếp được bằng Tiếng Nhật khi gọi cứu hộ?</strong>
+              <span data-i18n="sosBarDesc">Mở Thẻ cầu cứu Tiếng Nhật chuẩn để đưa trực tiếp cho người xung quanh hoặc nhân viên cứu nạn đọc.</span>
+            </div>
+          </div>
+          <button class="btn-primary" id="openSosModalInline" type="button">
+            <i data-lucide="volume-2" width="16" height="16"></i>
+            <span data-i18n="sosBarBtn">Mở Thẻ cầu cứu ngay</span>
+          </button>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Section 5: Kiểm tra phản xạ tình huống -->
+  <!-- =====================================================================
+       MỤC 4: KIỂM TRA PHẢN XẠ (ĐẶT CÂU HỎI TÌNH HUỐNG)
+       ===================================================================== -->
   <section id="drill">
     <div class="container">
       <div class="section-header section-header-center reveal-up">
         <div>
           <div class="section-tag">
             <i data-lucide="check-circle-2" width="15" height="15"></i>
-            <span data-i18n="sec5Tag">05 / MÔ PHỎNG TÌNH HUỐNG THỰC TẾ</span>
+            <span data-i18n="sec4Tag">04 / KIỂM TRA PHẢN XẠ SINH TỒN</span>
           </div>
-          <h2 class="section-title" data-i18n="sec5Title">Kiểm tra phản xạ sinh tồn 60 giây</h2>
+          <h2 class="section-title" data-i18n="sec4Title">Đặt câu hỏi & Kiểm tra phản xạ 60 giây</h2>
         </div>
       </div>
 
       <div class="quiz-card reveal-up" id="quizCard">
         <div class="quiz-top">
           <span class="mono quiz-meta" id="quizProgress">
-            TÌNH HUỐNG 01 / 03
+            TÌNH HUỐNG 01 / 04
           </span>
           <span class="mono quiz-score" id="quizScore">
             ĐIỂM: 0
@@ -521,7 +763,7 @@
 
         <div class="quiz-footer">
           <span class="quiz-source" data-i18n="quizSource">
-            Dựa trên sổ tay ứng phó thảm họa Tokyo Bousai
+            Dựa trên sổ tay ứng phó thảm họa Tokyo Bousai & JMA
           </span>
           <button class="btn-sos hidden" id="nextQuizBtn" type="button">
             <span id="nextQuizLabel">Tình huống tiếp theo</span>
