@@ -49,6 +49,20 @@ body {
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
   width: 100%;
+  transition: opacity 0.2s ease;
+}
+
+/* Tối ưu hiển thị chữ Tiếng Nhật bản địa khi chuyển ngữ sang JA */
+html[lang="ja"] body {
+  font-family: 'Noto Sans JP', 'Be Vietnam Pro', sans-serif;
+  line-height: 1.75;
+  word-break: normal;
+  overflow-wrap: break-word;
+  line-break: strict;
+}
+
+body.lang-switching {
+  opacity: 0.72;
 }
 
 img {
@@ -234,7 +248,7 @@ img {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 24px;
+  gap: 22px;
   list-style: none;
 }
 
@@ -242,7 +256,7 @@ img {
   position: relative;
   text-decoration: none;
   color: var(--text-secondary);
-  font-size: 0.9rem;
+  font-size: 0.88rem;
   font-weight: 500;
   padding: 4px 0;
   transition: color 0.2s ease;
@@ -275,6 +289,38 @@ img {
   display: flex;
   align-items: center;
   gap: 8px;
+}
+
+/* Nút chuyển ngữ duy nhất VI <-> 日本語 */
+.btn-lang {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 8px 13px;
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  font-family: 'Noto Sans JP', 'Be Vietnam Pro', sans-serif;
+  font-size: 0.83rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.22s var(--ease-out-expo);
+}
+
+.btn-lang:hover {
+  border-color: var(--bg-ink);
+  background-color: var(--bg-muted);
+  transform: translateY(-1px);
+}
+
+.btn-lang.is-ja {
+  background-color: var(--accent-tsunami-soft);
+  border-color: var(--accent-tsunami);
+  color: var(--accent-tsunami);
 }
 
 .btn-sos {
@@ -400,7 +446,6 @@ img {
   transition: transform 8.5s ease-out;
 }
 
-/* Hiệu ứng chuyển động đa hướng Ken Burns cho từng ảnh */
 .hero-slide[data-pan="zoom-in"] img { transform: scale(1.1); }
 .hero-slide[data-pan="zoom-in"].active img { transform: scale(1); }
 
@@ -471,10 +516,10 @@ img {
 }
 
 .hero-title {
-  font-size: clamp(1.8rem, 3.8vw, 3.35rem);
+  font-size: clamp(1.75rem, 3.6vw, 3.25rem);
   font-weight: 700;
-  line-height: 1.18;
-  letter-spacing: -0.025em;
+  line-height: 1.22;
+  letter-spacing: -0.02em;
   margin-bottom: 16px;
   color: #FFFFFF;
   animation: heroEnter 0.9s var(--ease-out-expo) 0.1s both;
@@ -569,7 +614,7 @@ img {
   font-size: 0.9rem;
   font-weight: 500;
   color: #F9FAFB;
-  min-height: 48px;
+  min-height: 52px;
   margin-bottom: 14px;
   transition: opacity 0.35s ease, transform 0.35s ease;
 }
@@ -685,7 +730,7 @@ section {
   font-size: clamp(1.5rem, 2.8vw, 2.3rem);
   font-weight: 700;
   letter-spacing: -0.02em;
-  line-height: 1.25;
+  line-height: 1.28;
   color: var(--text-primary);
 }
 
@@ -744,7 +789,6 @@ section {
   overflow: hidden;
 }
 
-/* Dual-layer crossfade image stage */
 .scenario-visual {
   position: relative;
   min-height: 430px;
@@ -1155,7 +1199,7 @@ section {
 
 .tsunami-metric {
   font-family: 'JetBrains Mono', monospace;
-  font-size: clamp(1.45rem, 2.1vw, 1.85rem);
+  font-size: clamp(1.35rem, 2vw, 1.75rem);
   font-weight: 700;
   color: var(--accent-tsunami-sky);
 }
@@ -1692,7 +1736,7 @@ footer {
 }
 
 /* ================= RESPONSIVE BREAKPOINTS (TABLET & LAPTOP NHỎ) ================= */
-@media (max-width: 1024px) {
+@media (max-width: 1120px) {
   .nav-links {
     display: none;
   }
@@ -1700,7 +1744,9 @@ footer {
   .mobile-menu-btn {
     display: grid;
   }
+}
 
+@media (max-width: 1024px) {
   .hero-grid {
     grid-template-columns: 1fr;
     gap: 28px;
@@ -1744,10 +1790,46 @@ footer {
 
   .navbar-inner {
     height: 62px;
+    gap: 6px;
+  }
+
+  .brand {
+    gap: 8px;
+  }
+
+  .brand-mark {
+    width: 32px;
+    height: 32px;
+    font-size: 0.85rem;
+  }
+
+  .brand-title {
+    font-size: 0.92rem;
   }
 
   .brand-sub {
     display: none;
+  }
+
+  .nav-actions {
+    gap: 6px;
+  }
+
+  .btn-lang {
+    min-height: 36px;
+    padding: 6px 9px;
+    font-size: 0.78rem;
+  }
+
+  .btn-sos {
+    min-height: 36px;
+    padding: 6px 10px;
+    font-size: 0.78rem;
+  }
+
+  .mobile-menu-btn {
+    width: 36px;
+    height: 36px;
   }
 
   .sos-text-full {
